@@ -31,11 +31,13 @@ select { font: inherit; }
   display: flex;
   justify-content: space-between;
   align-items: center;
+  gap: 12px;
   padding: 14px clamp(20px, 5vw, 72px);
   border-bottom: 1px solid var(--line);
   background: rgba(243, 239, 229, 0.96);
 }
 .wordmark { font-weight: 700; text-decoration: none; letter-spacing: -0.02em; }
+.project-return { display: inline-flex; align-items: center; min-height: 44px; flex-shrink: 0; padding: 0 8px; color: var(--accent); font: 700 12px/1.2 ui-monospace, SFMono-Regular, Menlo, monospace; }
 nav { display: flex; gap: 22px; font: 12px/1.2 ui-monospace, SFMono-Regular, Menlo, monospace; text-transform: uppercase; letter-spacing: 0.08em; }
 nav a { text-decoration: none; }
 
