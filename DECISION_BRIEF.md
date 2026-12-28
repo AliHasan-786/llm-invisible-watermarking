@@ -1,4 +1,21 @@
-# Decision brief: historical length evidence instrument
+# Decision brief: All projects return link
+
+Review branch `codex/watermark-return-path-1` is based on released main
+`aedeef4b657f17e140e3eb1e9e17cd3c0b5763be`. The live lab's previous header
+Portfolio link pointed to the hub root and disappeared on narrow screens.
+The replacement is a native All projects link outside the collapsing
+navigation, targeting `https://ali-hasan-ai.vercel.app/#labs`.
+
+On the exact local static build, Tab produced a visible focus ring at desktop
+and 320px, and Enter reached the public hub with the requested hash and an
+existing `labs` section. The hub stayed at the top in the observed Chrome
+session, so do not claim that the target section is automatically scrolled
+into view. That behavior belongs to the hub and was not changed here.
+
+No historical replay, licensing, protocol, or release inventory changes.
+Review branch only; no merge or manual deployment.
+
+## Previous gate: historical length evidence instrument
 
 **Date:** 2026-11-09
 

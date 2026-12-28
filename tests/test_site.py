@@ -8,6 +8,14 @@ REPO = Path(__file__).resolve().parents[1]
 SITE = REPO / "site"
 
 
+def test_visible_project_return_has_exact_destination():
+    html = (SITE / "index.html").read_text(encoding="utf-8")
+    header = html.split('<header class="masthead">', 1)[1].split("</header>", 1)[0]
+    # Outside the navigation that is hidden on narrow screens.
+    expected = '<a class="project-return" href="https://ali-hasan-ai.vercel.app/#labs">All projects</a>'
+    assert expected in header.split("</nav>", 1)[1]
+
+
 def test_site_has_required_interactions_and_honest_scope():
     html = (SITE / "index.html").read_text(encoding="utf-8")
     for required in (
